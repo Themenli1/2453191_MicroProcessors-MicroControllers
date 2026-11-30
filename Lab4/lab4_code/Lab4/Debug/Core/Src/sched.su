@@ -1,0 +1,11 @@
+sched.c:34:17:sched_lock	16	static,ignoring_inline_asm
+sched.c:41:13:sched_unlock	24	static,ignoring_inline_asm
+sched.c:46:13:clear_sched	16	static
+sched.c:65:13:insert_sorted	24	static
+sched.c:117:13:unlink_node	16	static
+sched.c:150:6:SCH_Init	8	static
+sched.c:158:10:SCH_Get_Time	4	static
+sched.c:163:10:SCH_Add_Task	32	static
+sched.c:202:6:SCH_Update	4	static
+sched.c:228:6:SCH_Dispatch_Tasks	16	static
+sched.c:260:9:SCH_Delete_Task	24	static
